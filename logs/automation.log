@@ -1,0 +1,567 @@
+23:39:31 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+23:39:45 INFO  tests.SearchingAndBooking -  Popup dismissed
+23:39:48 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+23:39:49 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+23:39:50 INFO  tests.SearchingAndBooking -  Date clicked
+23:40:02 INFO  tests.SearchingAndBooking -  Search clicked
+23:40:05 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+23:40:08 INFO  tests.SearchingAndBooking -  Applied Homes filter
+23:40:11 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+23:40:13 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+23:40:13 INFO  tests.SearchingAndBooking - Hotel 1: Pan Pacific Serviced Suites Nairobi | Total: ₹69010.00 | Per Night: ₹23003.33
+23:40:13 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹57813.00 | Per Night: ₹19271.00
+23:40:13 INFO  tests.SearchingAndBooking - Hotel 3: Capital M Residences -2 Bedrooms by James Nairobi Kenya | Total: ₹51608.00 | Per Night: ₹17202.67
+23:40:32 INFO  tests.SearchingAndBooking -  No popup appeared
+23:40:33 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+23:40:34 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+23:40:34 INFO  tests.SearchingAndBooking -  Date clicked
+23:40:46 INFO  tests.SearchingAndBooking -  Search clicked
+23:40:50 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+23:40:53 INFO  tests.SearchingAndBooking -  Switched Tab
+23:41:05 INFO  tests.SearchingAndBooking -  Room Selected
+23:41:05 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+23:41:15 INFO  tests.SearchingAndBooking -  Form filled
+23:41:29 INFO  tests.SearchingAndBooking -  No popup appeared
+23:41:33 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+23:41:38 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+23:41:48 INFO  tests.SearchingAndBooking -  Calendar opened
+23:41:49 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+23:41:52 INFO  tests.SearchingAndBooking -  Safari Tour selected
+23:41:57 INFO  tests.SearchingAndBooking -  Increased ticket count
+23:42:01 INFO  tests.SearchingAndBooking -  Booking form filled
+23:42:01 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+23:42:13 INFO  tests.SearchingAndBooking -  Browser closed
+23:42:17 INFO  tests.NegativeSearching -  Browser launched and maximized
+23:42:22 INFO  tests.NegativeSearching -  Popup dismissed
+23:42:25 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+23:42:25 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+23:42:26 INFO  tests.NegativeSearching -  Date clicked
+23:42:32 INFO  tests.NegativeSearching -  Search clicked
+23:42:56 INFO  tests.NegativeSearching -  No popup appeared
+23:42:57 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+23:42:57 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+23:42:57 INFO  tests.NegativeSearching -  Date clicked
+23:43:01 INFO  tests.NegativeSearching -  Search clicked
+23:43:21 INFO  tests.NegativeSearching -  Browser closed
+11:00:13 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:00:19 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:00:19 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:00:19 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:00:20 INFO  tests.SearchingAndBooking -  Date clicked
+11:00:25 INFO  tests.SearchingAndBooking -  Search clicked
+11:00:28 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:00:31 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:00:33 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:00:34 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:00:34 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹24790.00 | Per Night: ₹8263.33
+11:00:34 INFO  tests.SearchingAndBooking - Hotel 2: Pan Pacific Serviced Suites Nairobi | Total: ₹69246.00 | Per Night: ₹23082.00
+11:00:34 INFO  tests.SearchingAndBooking - Hotel 3: Broadwalk Residency | Total: ₹58011.00 | Per Night: ₹19337.00
+11:00:52 INFO  tests.SearchingAndBooking -  No popup appeared
+11:00:52 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:00:53 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:00:53 INFO  tests.SearchingAndBooking -  Date clicked
+11:00:57 INFO  tests.SearchingAndBooking -  Search clicked
+11:00:59 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:01:01 INFO  tests.SearchingAndBooking -  Switched Tab
+11:01:15 INFO  tests.SearchingAndBooking -  Room Selected
+11:01:15 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+11:01:26 INFO  tests.SearchingAndBooking -  Form filled
+11:01:39 INFO  tests.SearchingAndBooking -  No popup appeared
+11:01:41 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+11:01:44 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+11:01:54 INFO  tests.SearchingAndBooking -  Calendar opened
+11:01:54 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+11:01:57 INFO  tests.SearchingAndBooking -  Safari Tour selected
+11:02:00 INFO  tests.SearchingAndBooking -  Increased ticket count
+11:02:02 INFO  tests.SearchingAndBooking -  Booking form filled
+11:02:02 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+11:02:14 INFO  tests.SearchingAndBooking -  Browser closed
+11:02:17 INFO  tests.NegativeSearching -  Browser launched and maximized
+11:02:21 INFO  tests.NegativeSearching -  Popup dismissed
+11:02:22 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+11:02:22 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:02:22 INFO  tests.NegativeSearching -  Date clicked
+11:02:27 INFO  tests.NegativeSearching -  Search clicked
+11:02:50 INFO  tests.NegativeSearching -  No popup appeared
+11:02:50 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+11:02:50 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:02:51 INFO  tests.NegativeSearching -  Date clicked
+11:02:54 INFO  tests.NegativeSearching -  Search clicked
+11:02:57 INFO  tests.NegativeSearching -  Applied 5-star filter
+11:02:59 INFO  tests.NegativeSearching -  Switched Tab
+11:03:11 INFO  tests.NegativeSearching -  Room Selected
+11:03:11 INFO  tests.NegativeSearching -  Reserve Button Clicked
+11:03:11 INFO  tests.NegativeSearching -  Reserve Button Clicked
+11:03:20 INFO  tests.NegativeSearching -  Browser closed
+11:11:24 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:11:29 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:11:30 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:11:30 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:11:31 INFO  tests.SearchingAndBooking -  Date clicked
+11:11:36 INFO  tests.SearchingAndBooking -  Search clicked
+11:11:39 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:11:41 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:11:44 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:11:46 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:11:46 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹24790.00 | Per Night: ₹8263.33
+11:11:46 INFO  tests.SearchingAndBooking - Hotel 2: Pan Pacific Serviced Suites Nairobi | Total: ₹69246.00 | Per Night: ₹23082.00
+11:11:46 INFO  tests.SearchingAndBooking - Hotel 3: Broadwalk Residency | Total: ₹58011.00 | Per Night: ₹19337.00
+11:11:56 INFO  tests.SearchingAndBooking -  No popup appeared
+11:11:57 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:11:57 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:11:57 INFO  tests.SearchingAndBooking -  Date clicked
+11:12:02 INFO  tests.SearchingAndBooking -  Search clicked
+11:12:05 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:12:07 INFO  tests.SearchingAndBooking -  Switched Tab
+11:12:22 INFO  tests.SearchingAndBooking -  Room Selected
+11:12:22 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+11:12:31 INFO  tests.SearchingAndBooking -  Form filled
+11:12:38 INFO  tests.SearchingAndBooking -  No popup appeared
+11:12:40 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+11:12:44 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+11:12:44 INFO  tests.SearchingAndBooking -  Calendar opened
+11:12:44 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+11:12:47 INFO  tests.SearchingAndBooking -  Safari Tour selected
+11:12:50 INFO  tests.SearchingAndBooking -  Increased ticket count
+11:12:53 INFO  tests.SearchingAndBooking -  Booking form filled
+11:12:53 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+11:13:04 INFO  tests.SearchingAndBooking -  Browser closed
+11:13:08 INFO  tests.NegativeSearching -  Browser launched and maximized
+11:13:13 INFO  tests.NegativeSearching -  Popup dismissed
+11:13:14 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+11:13:14 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:13:15 INFO  tests.NegativeSearching -  Date clicked
+11:13:22 INFO  tests.NegativeSearching -  Search clicked
+11:13:44 INFO  tests.NegativeSearching -  No popup appeared
+11:13:44 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+11:13:45 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:13:45 INFO  tests.NegativeSearching -  Date clicked
+11:13:51 INFO  tests.NegativeSearching -  Search clicked
+11:13:53 INFO  tests.NegativeSearching -  Applied 5-star filter
+11:13:56 INFO  tests.NegativeSearching -  Switched Tab
+11:14:09 INFO  tests.NegativeSearching -  Room Selected
+11:14:09 INFO  tests.NegativeSearching -  Reserve Button Clicked
+11:14:10 INFO  tests.NegativeSearching -  Reserve Button Clicked
+11:14:21 INFO  tests.NegativeSearching -  Browser closed
+11:18:10 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:18:15 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:18:16 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:18:16 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:18:17 INFO  tests.SearchingAndBooking -  Date clicked
+11:18:23 INFO  tests.SearchingAndBooking -  Search clicked
+11:18:26 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:18:29 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:18:31 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:18:35 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:18:35 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹24790.00 | Per Night: ₹8263.33
+11:18:35 INFO  tests.SearchingAndBooking - Hotel 2: Pan Pacific Serviced Suites Nairobi | Total: ₹69246.00 | Per Night: ₹23082.00
+11:18:35 INFO  tests.SearchingAndBooking - Hotel 3: Broadwalk Residency | Total: ₹58011.00 | Per Night: ₹19337.00
+11:18:50 INFO  tests.SearchingAndBooking -  No popup appeared
+11:18:51 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:18:51 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:18:52 INFO  tests.SearchingAndBooking -  Date clicked
+11:18:56 INFO  tests.SearchingAndBooking -  Search clicked
+11:18:58 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:19:01 INFO  tests.SearchingAndBooking -  Switched Tab
+11:19:11 INFO  tests.SearchingAndBooking -  Room Selected
+11:19:11 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+11:19:21 INFO  tests.SearchingAndBooking -  Form filled
+11:19:34 INFO  tests.SearchingAndBooking -  No popup appeared
+11:19:35 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+11:19:39 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+11:19:49 INFO  tests.SearchingAndBooking -  Calendar opened
+11:19:50 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+11:19:53 INFO  tests.SearchingAndBooking -  Safari Tour selected
+11:19:56 INFO  tests.SearchingAndBooking -  Increased ticket count
+11:19:58 INFO  tests.SearchingAndBooking -  Booking form filled
+11:19:58 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+11:20:10 INFO  tests.SearchingAndBooking -  Browser closed
+11:20:14 INFO  tests.NegativeSearching -  Browser launched and maximized
+11:20:21 INFO  tests.NegativeSearching -  Popup dismissed
+11:20:23 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+11:20:23 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:20:24 INFO  tests.NegativeSearching -  Date clicked
+11:20:30 INFO  tests.NegativeSearching -  Search clicked
+11:20:55 INFO  tests.NegativeSearching -  No popup appeared
+11:20:56 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+11:20:56 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:20:57 INFO  tests.NegativeSearching -  Date clicked
+11:21:00 INFO  tests.NegativeSearching -  Search clicked
+11:21:20 INFO  tests.NegativeSearching -  Browser closed
+11:41:10 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:41:23 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:41:24 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:41:24 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:41:24 INFO  tests.SearchingAndBooking -  Date clicked
+11:41:29 INFO  tests.SearchingAndBooking -  Search clicked
+11:41:31 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:41:34 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:41:37 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:41:40 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:41:40 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹24790.00 | Per Night: ₹8263.33
+11:41:40 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹58011.00 | Per Night: ₹19337.00
+11:41:40 INFO  tests.SearchingAndBooking - Hotel 3: Capital M Residences -2 Bedrooms by James Nairobi Kenya | Total: ₹51785.00 | Per Night: ₹17261.67
+11:41:47 INFO  tests.SearchingAndBooking -  Browser closed
+17:07:56 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+17:08:04 INFO  tests.SearchingAndBooking -  Popup dismissed
+17:08:05 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+17:08:06 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+17:08:06 INFO  tests.SearchingAndBooking -  Date clicked
+17:08:22 INFO  tests.SearchingAndBooking -  Search clicked
+17:08:25 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+17:08:28 INFO  tests.SearchingAndBooking -  Applied Homes filter
+17:08:31 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+17:08:33 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+17:08:33 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹25099.00 | Per Night: ₹8366.33
+17:08:33 INFO  tests.SearchingAndBooking - Hotel 2: Pan Pacific Serviced Suites Nairobi | Total: ₹69246.00 | Per Night: ₹23082.00
+17:08:33 INFO  tests.SearchingAndBooking - Hotel 3: Broadwalk Residency | Total: ₹58011.00 | Per Night: ₹19337.00
+17:08:51 INFO  tests.SearchingAndBooking -  No popup appeared
+17:08:51 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+17:08:52 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+17:08:52 INFO  tests.SearchingAndBooking -  Date clicked
+17:08:58 INFO  tests.SearchingAndBooking -  Search clicked
+17:09:01 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+17:09:27 INFO  tests.SearchingAndBooking -  No popup appeared
+17:09:30 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+17:09:33 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+17:09:33 INFO  tests.SearchingAndBooking -  Calendar opened
+17:09:34 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+17:09:36 INFO  tests.SearchingAndBooking -  Safari Tour selected
+17:09:41 INFO  tests.SearchingAndBooking -  Increased ticket count
+17:09:43 INFO  tests.SearchingAndBooking -  Booking form filled
+17:09:43 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+17:09:56 INFO  tests.SearchingAndBooking -  Browser closed
+17:10:00 INFO  tests.NegativeSearching -  Browser launched and maximized
+10:24:31 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+10:24:37 INFO  tests.SearchingAndBooking -  Popup dismissed
+10:24:39 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+10:24:39 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+10:24:39 INFO  tests.SearchingAndBooking -  Date clicked
+10:24:46 INFO  tests.SearchingAndBooking -  Search clicked
+10:24:49 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+10:24:52 INFO  tests.SearchingAndBooking -  Applied Homes filter
+10:24:55 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+10:24:57 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+10:24:57 INFO  tests.SearchingAndBooking - Hotel 1: Sierraloft | Total: ₹24823.00 | Per Night: ₹8274.33
+10:24:57 INFO  tests.SearchingAndBooking - Hotel 2: Pan Pacific Serviced Suites Nairobi | Total: ₹69339.00 | Per Night: ₹23113.00
+10:24:57 INFO  tests.SearchingAndBooking - Hotel 3: Broadwalk Residency | Total: ₹58088.00 | Per Night: ₹19362.67
+10:25:19 INFO  tests.SearchingAndBooking -  No popup appeared
+10:25:19 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+10:25:19 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+10:25:20 INFO  tests.SearchingAndBooking -  Date clicked
+10:25:25 INFO  tests.SearchingAndBooking -  Search clicked
+10:25:27 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+10:25:31 INFO  tests.SearchingAndBooking -  Switched Tab
+10:25:40 INFO  tests.SearchingAndBooking -  Room Selected
+10:25:41 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+10:25:51 INFO  tests.SearchingAndBooking -  Form filled
+10:26:05 INFO  tests.SearchingAndBooking -  No popup appeared
+10:26:08 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+10:26:12 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+10:26:23 INFO  tests.SearchingAndBooking -  Calendar opened
+10:26:23 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+10:26:26 INFO  tests.SearchingAndBooking -  Safari Tour selected
+10:26:30 INFO  tests.SearchingAndBooking -  Increased ticket count
+10:26:32 INFO  tests.SearchingAndBooking -  Booking form filled
+10:26:32 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+10:26:44 INFO  tests.SearchingAndBooking -  Browser closed
+10:26:47 INFO  tests.NegativeSearching -  Browser launched and maximized
+10:26:52 INFO  tests.NegativeSearching -  Popup dismissed
+10:26:52 INFO  tests.NegativeSearching -  No popup appeared
+10:26:58 INFO  tests.NegativeSearching -  Browser closed
+08:41:58 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+08:42:06 INFO  tests.SearchingAndBooking -  Popup dismissed
+08:42:08 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:42:09 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:42:09 INFO  tests.SearchingAndBooking -  Date clicked
+08:42:17 INFO  tests.SearchingAndBooking -  Search clicked
+08:42:21 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+08:42:23 INFO  tests.SearchingAndBooking -  Applied Homes filter
+08:42:26 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:42:29 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+08:42:29 INFO  tests.SearchingAndBooking - Hotel 1: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+08:42:29 INFO  tests.SearchingAndBooking - Hotel 2: GemSuites Riverside Serviced Apartments and Hotel, Nairobi | Total: ₹71323.00 | Per Night: ₹23774.33
+08:42:29 INFO  tests.SearchingAndBooking - Hotel 3: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+08:42:46 INFO  tests.SearchingAndBooking -  No popup appeared
+08:42:47 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:42:47 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:42:47 INFO  tests.SearchingAndBooking -  Date clicked
+08:42:52 INFO  tests.SearchingAndBooking -  Search clicked
+08:42:55 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:42:58 INFO  tests.SearchingAndBooking -  Switched Tab
+08:43:09 INFO  tests.SearchingAndBooking -  Room Selected
+08:43:09 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+08:43:19 INFO  tests.SearchingAndBooking -  Form filled
+08:43:32 INFO  tests.SearchingAndBooking -  No popup appeared
+08:43:34 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+08:43:38 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+08:43:38 INFO  tests.SearchingAndBooking -  Calendar opened
+08:43:38 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+08:43:41 INFO  tests.SearchingAndBooking -  Safari Tour selected
+08:43:46 INFO  tests.SearchingAndBooking -  Increased ticket count
+08:43:48 INFO  tests.SearchingAndBooking -  Booking form filled
+08:43:48 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+08:44:00 INFO  tests.SearchingAndBooking -  Browser closed
+08:44:04 INFO  tests.NegativeSearching -  Browser launched and maximized
+08:44:14 INFO  tests.NegativeSearching -  Popup dismissed
+08:44:15 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+08:44:15 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:44:16 INFO  tests.NegativeSearching -  Date clicked
+08:44:23 INFO  tests.NegativeSearching -  Search clicked
+08:44:45 INFO  tests.NegativeSearching -  No popup appeared
+08:44:45 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+08:44:45 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:44:46 INFO  tests.NegativeSearching -  Date clicked
+08:44:50 INFO  tests.NegativeSearching -  Search clicked
+08:45:09 INFO  tests.NegativeSearching -  Browser closed
+08:47:55 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+08:48:04 INFO  tests.SearchingAndBooking -  Popup dismissed
+08:48:05 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:48:05 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:48:06 INFO  tests.SearchingAndBooking -  Date clicked
+08:48:12 INFO  tests.SearchingAndBooking -  Search clicked
+08:48:15 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+08:48:18 INFO  tests.SearchingAndBooking -  Applied Homes filter
+08:48:21 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:48:22 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+08:48:22 INFO  tests.SearchingAndBooking - Hotel 1: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+08:48:22 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹58207.00 | Per Night: ₹19402.33
+08:48:22 INFO  tests.SearchingAndBooking - Hotel 3: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+08:48:39 INFO  tests.SearchingAndBooking -  No popup appeared
+08:48:40 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:48:40 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:48:41 INFO  tests.SearchingAndBooking -  Date clicked
+08:48:51 INFO  tests.SearchingAndBooking -  Search clicked
+08:48:54 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:48:57 INFO  tests.SearchingAndBooking -  Switched Tab
+08:49:09 INFO  tests.SearchingAndBooking -  Room Selected
+08:49:10 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+08:49:19 INFO  tests.SearchingAndBooking -  Form filled
+08:49:31 INFO  tests.SearchingAndBooking -  No popup appeared
+08:49:33 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+08:49:37 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+08:49:37 INFO  tests.SearchingAndBooking -  Calendar opened
+08:49:37 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-10 to 2026-05-15
+08:49:40 INFO  tests.SearchingAndBooking -  Safari Tour selected
+08:50:16 INFO  tests.SearchingAndBooking -  Browser closed
+08:50:19 INFO  tests.NegativeSearching -  Browser launched and maximized
+08:50:30 INFO  tests.NegativeSearching -  Popup dismissed
+08:50:32 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+08:50:34 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:50:34 INFO  tests.NegativeSearching -  Date clicked
+08:50:35 INFO  tests.NegativeSearching -  Search clicked
+08:51:01 INFO  tests.NegativeSearching -  No popup appeared
+08:51:02 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+08:51:02 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:51:03 INFO  tests.NegativeSearching -  Date clicked
+08:51:04 INFO  tests.NegativeSearching -  Search clicked
+08:51:27 INFO  tests.NegativeSearching -  Browser closed
+08:55:24 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+08:55:31 INFO  tests.SearchingAndBooking -  Popup dismissed
+08:55:32 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:55:32 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:55:33 INFO  tests.SearchingAndBooking -  Date clicked
+08:55:39 INFO  tests.SearchingAndBooking -  Search clicked
+08:55:42 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+08:55:45 INFO  tests.SearchingAndBooking -  Applied Homes filter
+08:55:48 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:55:50 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+08:55:50 INFO  tests.SearchingAndBooking - Hotel 1: Broadwalk Residency | Total: ₹58207.00 | Per Night: ₹19402.33
+08:55:50 INFO  tests.SearchingAndBooking - Hotel 2: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+08:55:50 INFO  tests.SearchingAndBooking - Hotel 3: GemSuites Riverside Serviced Apartments and Hotel, Nairobi | Total: ₹71323.00 | Per Night: ₹23774.33
+08:56:07 INFO  tests.SearchingAndBooking -  No popup appeared
+08:56:08 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+08:56:08 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+08:56:08 INFO  tests.SearchingAndBooking -  Date clicked
+08:56:13 INFO  tests.SearchingAndBooking -  Search clicked
+08:56:16 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+08:56:19 INFO  tests.SearchingAndBooking -  Switched Tab
+08:56:29 INFO  tests.SearchingAndBooking -  Room Selected
+08:56:29 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+08:56:38 INFO  tests.SearchingAndBooking -  Form filled
+08:56:51 INFO  tests.SearchingAndBooking -  No popup appeared
+08:56:54 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+08:56:57 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+08:57:08 INFO  tests.SearchingAndBooking -  Calendar opened
+08:57:08 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-22 to 2026-05-26
+08:57:11 INFO  tests.SearchingAndBooking -  Safari Tour selected
+08:57:16 INFO  tests.SearchingAndBooking -  Increased ticket count
+08:57:19 INFO  tests.SearchingAndBooking -  Booking form filled
+08:57:20 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+08:57:31 INFO  tests.SearchingAndBooking -  Browser closed
+08:57:35 INFO  tests.NegativeSearching -  Browser launched and maximized
+08:57:45 INFO  tests.NegativeSearching -  Popup dismissed
+08:57:46 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+08:57:47 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:57:47 INFO  tests.NegativeSearching -  Date clicked
+08:57:53 INFO  tests.NegativeSearching -  Search clicked
+08:58:16 INFO  tests.NegativeSearching -  No popup appeared
+08:58:17 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+08:58:17 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+08:58:18 INFO  tests.NegativeSearching -  Date clicked
+08:58:23 INFO  tests.NegativeSearching -  Search clicked
+08:58:44 INFO  tests.NegativeSearching -  Browser closed
+09:18:17 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+09:18:23 INFO  tests.SearchingAndBooking -  Popup dismissed
+09:18:25 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+09:18:26 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+09:18:27 INFO  tests.SearchingAndBooking -  Date clicked
+09:18:34 INFO  tests.SearchingAndBooking -  Search clicked
+09:18:38 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+09:18:40 INFO  tests.SearchingAndBooking -  Applied Homes filter
+09:18:43 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+09:18:45 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+09:18:45 INFO  tests.SearchingAndBooking - Hotel 1: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+09:18:45 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹58207.00 | Per Night: ₹19402.33
+09:18:45 INFO  tests.SearchingAndBooking - Hotel 3: Capital M Skyline Sanctuary by BednBeyond 3BR Penthouse | Total: ₹80101.00 | Per Night: ₹26700.33
+09:18:59 INFO  tests.SearchingAndBooking -  No popup appeared
+09:18:59 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+09:19:00 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+09:19:00 INFO  tests.SearchingAndBooking -  Date clicked
+09:19:05 INFO  tests.SearchingAndBooking -  Search clicked
+09:19:08 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+09:19:10 INFO  tests.SearchingAndBooking -  Switched Tab
+09:19:24 INFO  tests.SearchingAndBooking -  Room Selected
+09:19:24 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+09:19:33 INFO  tests.SearchingAndBooking -  Form filled
+09:19:46 INFO  tests.SearchingAndBooking -  No popup appeared
+09:19:47 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+09:19:51 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+09:20:01 INFO  tests.SearchingAndBooking -  Calendar opened
+09:20:01 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-22 to 2026-05-26
+09:20:04 INFO  tests.SearchingAndBooking -  Safari Tour selected
+09:20:07 INFO  tests.SearchingAndBooking -  Increased ticket count
+09:20:09 INFO  tests.SearchingAndBooking -  Booking form filled
+09:20:09 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+09:20:20 INFO  tests.SearchingAndBooking -  Browser closed
+09:20:23 INFO  tests.NegativeSearching -  Browser launched and maximized
+09:20:28 INFO  tests.NegativeSearching -  Popup dismissed
+09:20:29 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+09:20:30 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+09:20:30 INFO  tests.NegativeSearching -  Date clicked
+09:20:35 INFO  tests.NegativeSearching -  Search clicked
+09:20:57 INFO  tests.NegativeSearching -  No popup appeared
+09:20:57 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+09:20:58 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+09:20:58 INFO  tests.NegativeSearching -  Date clicked
+09:21:01 INFO  tests.NegativeSearching -  Search clicked
+09:21:18 INFO  tests.NegativeSearching -  Browser closed
+09:27:19 INFO  tests.NegativeSearching -  Browser launched and maximized
+09:27:24 INFO  tests.NegativeSearching -  Popup dismissed
+09:27:26 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+09:27:26 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+09:27:26 INFO  tests.NegativeSearching -  Date clicked
+09:27:33 INFO  tests.NegativeSearching -  Search clicked
+09:27:36 INFO  tests.NegativeSearching -  Applied 5-star filter
+09:27:39 INFO  tests.NegativeSearching -  Switched Tab
+09:27:52 INFO  tests.NegativeSearching -  Room Selected
+09:27:53 INFO  tests.NegativeSearching -  Reserve Button Clicked
+09:28:04 INFO  tests.NegativeSearching -  Browser closed
+11:38:57 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:39:14 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:39:15 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:39:15 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:39:16 INFO  tests.SearchingAndBooking -  Date clicked
+11:39:22 INFO  tests.SearchingAndBooking -  Search clicked
+11:39:25 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:39:28 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:39:30 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:39:32 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:39:32 INFO  tests.SearchingAndBooking - Hotel 1: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+11:39:32 INFO  tests.SearchingAndBooking - Hotel 2: GemSuites Riverside Serviced Apartments and Hotel, Nairobi | Total: ₹71323.00 | Per Night: ₹23774.33
+11:39:32 INFO  tests.SearchingAndBooking - Hotel 3: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+11:39:48 INFO  tests.SearchingAndBooking -  No popup appeared
+11:39:49 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:39:49 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:39:49 INFO  tests.SearchingAndBooking -  Date clicked
+11:39:55 INFO  tests.SearchingAndBooking -  Search clicked
+11:40:37 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:40:47 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:40:47 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:40:48 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:40:48 INFO  tests.SearchingAndBooking -  Date clicked
+11:40:54 INFO  tests.SearchingAndBooking -  Search clicked
+11:40:58 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:41:01 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:41:03 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:41:05 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:41:05 INFO  tests.SearchingAndBooking - Hotel 1: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+11:41:05 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹58207.00 | Per Night: ₹19402.33
+11:41:05 INFO  tests.SearchingAndBooking - Hotel 3: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+11:41:22 INFO  tests.SearchingAndBooking -  No popup appeared
+11:41:22 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:41:23 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:41:23 INFO  tests.SearchingAndBooking -  Date clicked
+11:41:27 INFO  tests.SearchingAndBooking -  Search clicked
+11:41:29 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:41:32 INFO  tests.SearchingAndBooking -  Switched Tab
+11:41:43 INFO  tests.SearchingAndBooking -  Room Selected
+11:41:43 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+11:41:52 INFO  tests.SearchingAndBooking -  Form filled
+11:42:05 INFO  tests.SearchingAndBooking -  No popup appeared
+11:42:10 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+11:42:14 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+11:42:24 INFO  tests.SearchingAndBooking -  Calendar opened
+11:42:25 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-22 to 2026-05-26
+11:42:28 INFO  tests.SearchingAndBooking -  Safari Tour selected
+11:42:35 INFO  tests.SearchingAndBooking -  Increased ticket count
+11:42:38 INFO  tests.SearchingAndBooking -  Booking form filled
+11:42:38 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+11:42:50 INFO  tests.SearchingAndBooking -  Browser closed
+11:42:53 INFO  tests.NegativeSearching -  Browser launched and maximized
+11:43:04 INFO  tests.NegativeSearching -  Popup dismissed
+11:43:05 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+11:43:05 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:43:05 INFO  tests.NegativeSearching -  Date clicked
+11:43:13 INFO  tests.NegativeSearching -  Search clicked
+11:43:38 INFO  tests.NegativeSearching -  No popup appeared
+11:43:38 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+11:43:38 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:43:39 INFO  tests.NegativeSearching -  Date clicked
+11:43:41 INFO  tests.NegativeSearching -  Search clicked
+11:44:02 INFO  tests.NegativeSearching -  Browser closed
+11:46:37 INFO  tests.SearchingAndBooking -  Browser launched and maximized
+11:46:49 INFO  tests.SearchingAndBooking -  Popup dismissed
+11:46:50 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:46:51 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:46:51 INFO  tests.SearchingAndBooking -  Date clicked
+11:46:57 INFO  tests.SearchingAndBooking -  Search clicked
+11:47:00 INFO  tests.SearchingAndBooking -  Applied 5-star filter
+11:47:03 INFO  tests.SearchingAndBooking -  Applied Homes filter
+11:47:05 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:47:08 INFO  tests.SearchingAndBooking - --- Top 3 Hotel Results ---
+11:47:08 INFO  tests.SearchingAndBooking - Hotel 1: Pan Pacific Serviced Suites Nairobi | Total: ₹69481.00 | Per Night: ₹23160.33
+11:47:08 INFO  tests.SearchingAndBooking - Hotel 2: Broadwalk Residency | Total: ₹58207.00 | Per Night: ₹19402.33
+11:47:08 INFO  tests.SearchingAndBooking - Hotel 3: Stone Age Nairobi - Rooftop Swimming Pool & Lounge, Gym, Games room, Office Space, 270 Cafè- WESTLANDS | Total: ₹35988.00 | Per Night: ₹11996.00
+11:47:25 INFO  tests.SearchingAndBooking -  No popup appeared
+11:47:26 INFO  tests.SearchingAndBooking -  Destination entered: Nairobi
+11:47:26 INFO  tests.SearchingAndBooking -  Selecting Hotel Check-in/Check-out dates.
+11:47:26 INFO  tests.SearchingAndBooking -  Date clicked
+11:47:30 INFO  tests.SearchingAndBooking -  Search clicked
+11:47:33 INFO  tests.SearchingAndBooking -  Applied Elevator filter
+11:47:36 INFO  tests.SearchingAndBooking -  Switched Tab
+11:47:48 INFO  tests.SearchingAndBooking -  Room Selected
+11:47:49 INFO  tests.SearchingAndBooking -  Reserve Button Clicked
+11:47:58 INFO  tests.SearchingAndBooking -  Form filled
+11:48:13 INFO  tests.SearchingAndBooking -  No popup appeared
+11:48:15 INFO  tests.SearchingAndBooking -  Navigated to Attractions
+11:48:19 INFO  tests.SearchingAndBooking -  Attraction searched: Nairobi Gallery
+11:48:19 INFO  tests.SearchingAndBooking -  Calendar opened
+11:48:19 INFO  tests.SearchingAndBooking -  Dates selected: 2026-05-22 to 2026-05-26
+11:48:22 INFO  tests.SearchingAndBooking -  Safari Tour selected
+11:48:25 INFO  tests.SearchingAndBooking -  Increased ticket count
+11:48:28 INFO  tests.SearchingAndBooking -  Booking form filled
+11:48:28 INFO  tests.SearchingAndBooking -  TEST PASS: Complete booking button is visible
+11:48:39 INFO  tests.SearchingAndBooking -  Browser closed
+11:48:42 INFO  tests.NegativeSearching -  Browser launched and maximized
+11:48:51 INFO  tests.NegativeSearching -  Popup dismissed
+11:48:52 INFO  tests.NegativeSearching -  Destination entered: @@@@@
+11:48:52 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:48:53 INFO  tests.NegativeSearching -  Date clicked
+11:48:59 INFO  tests.NegativeSearching -  Search clicked
+11:49:25 INFO  tests.NegativeSearching -  No popup appeared
+11:49:25 INFO  tests.NegativeSearching -  Destination entered: Nairobi
+11:49:25 INFO  tests.NegativeSearching -  Selecting Hotel Check-in/Check-out dates.
+11:49:26 INFO  tests.NegativeSearching -  Date clicked
+11:49:29 INFO  tests.NegativeSearching -  Search clicked
+11:49:48 INFO  tests.NegativeSearching -  Browser closed
